@@ -17,7 +17,7 @@
 | MR-02 protocol | 235ac643bc64 | 23:53:41Z (freeze) | Block 979483, ~00:08:18Z | **Confirmed**. See the caveat below. |
 | R001–R034 archive manifest | 0b1c4378f708 | ~23:52Z | Block 979483, ~00:08:18Z | **Confirmed** (retrospective archive) |
 | R001–R034 protocol check | 312cfad901d5 | ~23:52Z | Block 979483, ~00:08:18Z | **Confirmed** (retrospective archive) |
-| R035 register snapshot | 89b2d30f310e | ~00:06Z | none yet | **Pending.** Not an independent proof yet. |
+| R035 register snapshot | 89b2d30f310e | 00:06:34Z | Block 979490, ~00:57:06Z | **Confirmed** (upgraded 2026-12-10T03:18Z) |
 
 ## How to read these times
 - **Submission time:** our local clock. It is not independent evidence.
@@ -30,3 +30,11 @@
 - From now on, confirmatory analyses wait for a confirmed timestamp before outcome access (PROTOCOL_TIMESTAMPING_GUIDE.md).
 
 **Pre-upgrade receipts** are kept in provenance/snapshots/pre-upgrade-receipts/.
+
+## Update 2026-12-10T03:18Z (R036)
+- **R035 register snapshot upgraded:**
+  - Bitcoin block **979490**, hash 000000000000000000007abbff0f35651affd812f551c026a8326820b90cb45c.
+  - Merkle root 72fb1dc0…49b1, matching the block header on blockstream.info. The block hash is identical on mempool.space.
+  - Header time 2026-12-10T00:57:06Z (median-time-past 00:22:03Z).
+- **All five receipts are now complete.**
+- **Classifications are unchanged.** MR-02 remains **independently attested after outcome access, not prospective registration**.

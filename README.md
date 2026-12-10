@@ -1,4 +1,4 @@
-# SCI-Agent-Lab provenance commitments (STAGED, NOT PUBLISHED)
+# SCI-Agent-Lab provenance commitments
 This repository publishes **cryptographic commitments** for research protocols of SCI-Agent-Lab, an independent, founder-directed computational research project on chronic spinal cord injury. It does **not** publish the research itself.
 
 ## What a commitment shows
@@ -13,3 +13,13 @@ This repository publishes **cryptographic commitments** for research protocols o
 2. Run `pip install opentimestamps-client`, then `ots verify <file>.ots`. Without a Bitcoin node, use `ots --no-bitcoin verify` and check the printed merkle root on a block explorer, or use https://opentimestamps.org.
 
 A fully disclosed synthetic example is in `demo/`.
+
+## Times: what is independent and what is not
+- `recorded_freeze_utc_project_clock`, `recorded_utc` and `ots_submission_utc_local_clock` come from our own computer clock. **They are not independent evidence.**
+- `bitcoin_block_height`, `bitcoin_block_hash` and `block_header_time_utc` are independent attestations. Bitcoin header times may differ from real time by up to about 2 hours.
+- `TIMESTAMP_VERIFICATION_RECORD.md` lists each receipt and its block. **MR-02 is not a prospective registration**: its independent attestation is later than our first access to its outcome data.
+
+## About this project
+- The research is conducted with AI assistance (Claude Code agents) under founder direction.
+- AI review is **not** human peer review.
+- The research files themselves are private and are **not** in this repository.
