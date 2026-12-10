@@ -1,0 +1,15 @@
+# SCI-Agent-Lab provenance commitments (STAGED, NOT PUBLISHED)
+This repository publishes **cryptographic commitments** for research protocols of SCI-Agent-Lab, an independent, founder-directed computational research project on chronic spinal cord injury. It does **not** publish the research itself.
+
+## What a commitment shows
+- Each row of `COMMITMENTS.csv` gives the SHA-256 of a document and an OpenTimestamps receipt (`.ots`).
+- Once the receipt is confirmed in Bitcoin, it proves the document existed no later than that block's time.
+- If we later disclose the document, anyone can check that it is byte-identical to the committed one.
+- **It does not show** authorship, correctness, or that outcome data were unseen. Our outcome-access statements are in `PUBLIC_RECORDS.jsonl` and remain our own assertions.
+- Records labelled *retrospective archive timestamp* prove only existence at the archive date, **not** that earlier work was prospectively registered.
+
+## How to verify
+1. Obtain the disclosed file. Run `shasum -a 256 <file>` and compare it with `COMMITMENTS.csv`.
+2. Run `pip install opentimestamps-client`, then `ots verify <file>.ots`. Without a Bitcoin node, use `ots --no-bitcoin verify` and check the printed merkle root on a block explorer, or use https://opentimestamps.org.
+
+A fully disclosed synthetic example is in `demo/`.
