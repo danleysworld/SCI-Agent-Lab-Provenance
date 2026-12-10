@@ -23,3 +23,9 @@ A fully disclosed synthetic example is in `demo/`.
 - The research is conducted with AI assistance (Claude Code agents) under founder direction.
 - AI review is **not** human peer review.
 - The research files themselves are private and are **not** in this repository.
+
+## Level-2 commitments (from 2026-12-10)
+- `L2_COMMITMENTS.jsonl` lists, for each confirmatory or predictive-validation experiment, the SHA-256 of every frozen artefact (protocol, analysis script, predictor inputs). The artefacts themselves stay private but are retained.
+- Each entry has a matching public **issue** whose GitHub-generated `created_at` is the independent commitment time. Our project policy forbids outcome access before that time; that policy is our own assertion.
+- Optional OpenTimestamps receipts may follow later. A Bitcoin attestation time is always reported separately from the GitHub commitment time.
+- Corrections are added as new records. Earlier records are never edited, and the `main` branch is protected against force pushes.
